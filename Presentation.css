@@ -1,0 +1,215 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#Header, 
+#introduce,
+#How, 
+#more,
+#end,
+#Why,
+#goal, 
+#Help,
+#Plan {
+    width: 85%;
+    margin-left: 15%;
+}
+
+.navbar {
+    width: 15%;
+    height: 100vh;
+    position: fixed;
+    text-align: center;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+.navbar a {
+    color: black;
+    text-decoration: none;
+    font-size: 40px;
+}
+
+.navbar a:hover {
+    font-weight: bold;
+    color: red;
+}
+
+/* Header */
+#Header {
+    background-image: url("https://img.freepik.com/free-vector/futuristic-white-technology-background_23-2148390336.jpg?semt=ais_hybrid&w=740&q=80");
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    background-size: cover;
+    background-position: center;
+}
+#Header h1 {
+    padding: 20px;
+    text-align: center;
+}
+.hobbies {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.hobbies img {
+    width: 250px;
+    height: min-content;
+    border-radius: 20px;
+}
+/* Introduce */
+#introduce {
+    height: 100vh;
+    font-size: 30px;
+    background-color: lightblue;
+}
+.content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 10%;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+h2 {
+    text-align: center;
+}
+
+/* How */
+#How {
+    height: 100vh;
+    font-size: 30px;
+    color: black;
+}
+.HowGrid {
+    padding: 20px;
+    display: grid;
+    grid-gap: 20px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(1, 300px);
+}
+.HowGrid .data {
+    border: 2px solid black;
+    text-align: center;
+    background-color: black;
+    color: white;
+    box-shadow: darkgray 5px 20px 20px;
+    border-radius: 20px;
+}
+/* Why Software Engineering */
+#Why {
+    height: 100vh;
+    font-size: 30px;
+    background-color: lightblue;
+}
+.Why {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.WhyNot {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.WhyNot .data {
+    text-align: center;
+
+}
+.WhyNot .data img {
+    width: 250px;
+    border-radius: 20px;
+}
+/* Career Goal */
+#goal {
+    text-align: center;
+    height: 100vh;
+    font-size: 30px;
+}
+#goal .data {
+    display: flex;
+    justify-content: space-evenly;
+}
+#goal .data img {
+    width: 250px;
+    height: 250px;
+}
+/* How software engineering help achieve goal */
+#Help {
+    height: 100vh;
+    font-size: 30px;
+    background-color: lightblue;
+}
+#Help .HowTo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    text-align: center;
+}
+.HowTo .data img {
+    height: 250px;
+    border-radius: 20px;
+}
+/* Plan */
+#Plan {
+    height: 100vh;
+    font-size: 30px;
+}
+#Plan .WhatPlan {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    text-align: center;
+}
+.WhatPlan .data {
+    border: solid black 2px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    box-shadow: darkgray 5px 20px 20px;
+}
+/* More Information */
+#more {
+    height: 100vh;
+    font-size: 30px;
+    color: black;
+    background-color: lightblue;
+}
+.WhatSupport {
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: space-evenly;
+}
+.WhatSupport .data {
+    border: solid black 2px;
+    padding: 20px;
+    background-color: black;
+    color: white;
+    box-shadow: darkgray 5px 20px 20px;
+    border-radius: 20px;
+}
+#end {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    font-size: 100px;
+
+}
+#end h1 {
+    padding: 0 auto 0;
+    margin: 0 auto 0;
+}
+#end img {
+    height: 200px;
+}
